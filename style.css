@@ -1,0 +1,159 @@
+body {
+    font-family: 'Georgia', serif; /* Font Serif untuk kesan elegan */
+    margin: 0;
+    padding: 0;
+    background-color: #f8f8f8; /* Latar belakang abu-abu muda */
+    color: #333;
+}
+
+/* --- HEADER & NAVIGASI (Kunci Elegan) --- */
+header {
+    background-color: #ffffff; /* Latar belakang header putih bersih */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    padding: 20px 50px;
+    border-top: 5px solid #8B4513; /* Aksen warna coklat/songket */
+}
+
+.logo {
+    font-family: 'Arial Black', sans-serif;
+    font-size: 28px;
+    color: #333;
+    text-decoration: none;
+    display: block;
+    margin-bottom: 10px;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap; /* Agar responsif di layar kecil */
+    justify-content: flex-start;
+}
+
+nav ul li {
+    margin-right: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    padding: 5px 0;
+    transition: color 0.3s, border-bottom 0.3s;
+    text-transform: uppercase;
+    font-size: 14px;
+    border-bottom: 2px solid transparent;
+}
+
+nav ul li a:hover {
+    color: #8B4513; /* Hover warna aksen coklat/songket */
+    border-bottom: 2px solid #8B4513;
+}
+
+/* --- Teks Berjalan (MARQUEE MODERN) --- */
+.running-text {
+    background-color: #20b543; /* Warna kontras dari latar belakang */
+    color: #130909;
+    padding: 8px 0;
+    overflow: hidden;
+    white-space: nowrap;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+/* Catatan: Untuk animasi teks berjalan modern, Anda perlu JavaScript atau @keyframes CSS. Marquee HTML lebih sederhana untuk demonstrasi tugas */
+
+/* --- KONTEN UTAMA (Modern Grid Layout) --- */
+.container {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+h1, h2 {
+    text-align: center;
+    color: #444;
+    text-transform: uppercase;
+    margin-bottom: 30px;
+}
+
+/* Grid untuk Pakaian Adat */
+.adat-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* Responsif */
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.adat-card {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.3s;
+}
+
+.adat-card:hover {
+    transform: translateY(-5px); /* Efek hover elegan */
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+.adat-card img {
+    width: 100%;
+    height: 200px; /* Tinggi tetap untuk konsistensi */
+    object-fit: cover;
+    display: block;
+}
+
+.card-content {
+    padding: 20px;
+}
+
+.card-content h3 {
+    margin-top: 0;
+    color: #8B4513;
+    font-size: 20px;
+}
+
+.card-content p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* --- PROFIL PENULIS --- */
+.profile-box {
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    text-align: center;
+}
+
+.profile-box h2 {
+    color: #8B4513;
+}
+
+.profile-box ul {
+    list-style: none;
+    padding: 0;
+    max-width: 400px;
+    margin: 20px auto;
+    text-align: left;
+}
+
+.profile-box ul li {
+    margin-bottom: 10px;
+    border-bottom: 1px dotted #ddd;
+    padding-bottom: 5px;
+}
+
+/* --- FOOTER --- */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #333;
+    color: #fff;
+    margin-top: 50px;
+    font-size: 12px;
+}
